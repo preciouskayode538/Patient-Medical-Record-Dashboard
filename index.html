@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+    <header>
+      <h1 id="title">Patient Medical Records</h1>
+      <p id="description"> This dashboard provides a brief overview of existing patient medical records, including demographic data and patient status.</p>
+    </header>
+    <main>
+      <section>
+        <h2>Patient Records</h2>
+        <table id="patient-table">
+        <caption><strong>Patient Medical Records Overview</strong></caption>
+          <thead>
+            <tr>
+              <th scope="col">Patient Name</th>
+              <th scope="col">Age</th>
+              <th scope="col">Gender</th>
+              <th scope="col">Department</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Paul DEAN</td>
+              <td>59</td>
+              <td>Male</td>
+              <td>Cardiology</td>
+              <td>Critical</td>
+            </tr>
+            <tr>
+              <td>Michelle SMITH</td>
+              <td>25</td>
+              <td>Female</td>
+              <td>Gynaecology</td>
+              <td>Stable</td>
+            </tr>
+            <tr>
+              <td>Jones Kapper</td>
+              <td>43</td>
+              <td>Male</td>
+              <td>General Medicine</td>
+              <td>Critical</td>
+            </tr>
+            <tr>
+              <td>Drey BUSH</td>
+              <td>80</td>
+              <td>Male</td>
+              <td>Geriatrics</td>
+              <td>Critical</td>
+            </tr>
+            <tr>
+              <td>Olivia WONDER</td>
+              <td>62</td>
+              <td>Female</td>
+              <td>Haematology</td>
+              <td>Stable</td>
+            </tr>
+            <tr>
+              <td>Bella GRIN</td>
+              <td>10</td>
+              <td>Female</td>
+              <td>Paediatrics</td>
+              <td>Critical</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section>
+        <h2>Add a New Patient Record</h2>
+        <p>To add a new patient record, kindly fill in the form below.</p>
+        <p>Please complete all required fields.</p>
+        <form id="record-form">
+          <label for="patient-name"><strong>Full Name:</strong></label>
+          <input id="patient-name" type="text" name="patient-name" minlength="4" maxlength="30" placeholder="e.g. John Doe" required>
+          <br>
+          <label for="patient-age"><strong>Age:</strong></label>
+          <input id="patient-age" type="number" name="patient-age" min="1" required/>
+          <br>
+          <fieldset>
+            <legend><strong>Gender</strong></legend>
+            <input id="female" type="radio" name="gender" value="female" required/>
+            <label for="female">Female</label>
+            <input id="male" type="radio" name="gender" value="male"/>
+            <label for="male">Male</label>
+            <input id="undisclosed" type="radio" name="gender" value="undisclosed"/>
+            <label for="undisclosed">Wish not to disclose</label>
+          </fieldset>
+          <br>
+          <label for="department"><strong>Department:</strong></label>
+          <select id="department" name="department" required>
+            <option value="" disabled selected>Select a department</option>
+            <option value="cardiology">Cardiology</option>
+            <option value="dermatology">Dermatology</option>
+            <option value="paediatrics">Paediatrics</option>
+            <option value="medicine">Medicine</option>
+            <option value="psychiatry">Psychiatry</option>
+            <option value="gynaecology">Gynaecology</option>
+            <option value="haematology">Haematology</option>
+            <option value="nephrology">Nephrology</option>
+          </select>
+          <br>
+          <fieldset>
+            <legend><strong>Patient Status</strong></legend>
+            <input id="critical-option" type="radio" name="patient-status" value="critical" required/>
+            <label for="critical-option">Critical</label>
+            <input id="stable-option" type="radio" name="patient-status" value="stable"/>
+            <label for="stable-option">Stable</label>
+            <input id="observation-option" type="radio" name="patient-status" value="observation"/>
+            <label for="observation-option">Under Observation</label>
+          </fieldset>
+          <br>
+          <fieldset>
+          <legend><strong>Additional Comments:</strong></legend>
+          <textarea id="comments" cols="40" rows="4" name="comments" placeholder="Write any additional comments relevant to the patient's records."></textarea>
+          </fieldset>
+          <button type="reset">Reset form</button>
+          <button id="submit" type="submit">Submit form</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>© 2026 Patient Record System</p>
+    </footer>
+  </body>
+</html>
